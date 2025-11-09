@@ -1,0 +1,19 @@
+meta {
+  name: create-product
+  type: http
+  seq: 1
+}
+
+post {
+  url: http://localhost:3000/api/products
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name" : "smart watch",
+    "price" : 499,
+    "image" : "wwww"
+  }
+}

@@ -1,0 +1,19 @@
+meta {
+  name: update-product
+  type: http
+  seq: 1
+}
+
+put {
+  url: http://localhost:3000/api/products/10
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name" : "gundam",
+    "price" : 155,
+    "image" : "ffff"
+  }
+}
